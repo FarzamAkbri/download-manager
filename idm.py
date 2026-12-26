@@ -86,4 +86,5 @@ def main_menu():
         else:
             print("گزینهٔ نامعتبر")
 
-main_menu()
+if __name__ == "__main__" :
+    main_menu()
